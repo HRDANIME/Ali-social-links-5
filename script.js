@@ -20,7 +20,7 @@ const profileImg = document.getElementById('profileImg');
 
 // Replace this URL with your actual image URL
 
-const imageURL = 'https://pixvid.org/images/2025/10/21/kibyX.jpg';
+const imageURL = 'https://sudden-plum-2lcqte63x7.edgeone.app/IMG_20251020_211809_673.jpg';
 
 if (profileImg) {
 
